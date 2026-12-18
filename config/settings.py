@@ -30,7 +30,9 @@ SECRET_KEY = 'django-insecure-!g8nspxi78*6g(ror=!!%pu_6t=t&@dv-ebkjg^^c^35tz_vb7
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'student-rest-api-2.onrender.com'
+]
 
 
 # Application definition
